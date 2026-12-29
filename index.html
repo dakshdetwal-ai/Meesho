@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover everyday products at affordable prices." />
+  <title>Meesho — Shop Smarter</title>
+  <style>
+    :root { --pink:#9f2089; --ink:#252525; --muted:#777; --line:#eee; --bg:#fafafa; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:white; }
+    header { border-bottom:1px solid var(--line); position:sticky; top:0; background:#fff; z-index:5; }
+    .top { max-width:1180px; margin:auto; padding:15px 20px; display:flex; align-items:center; gap:28px; }
+    .logo { color:var(--pink); font-size:30px; font-weight:800; letter-spacing:-1.5px; text-decoration:none; }
+    .search { flex:1; max-width:560px; display:flex; border:1px solid #bbb; border-radius:5px; overflow:hidden; }
+    .search input { width:100%; border:0; padding:13px; font-size:15px; outline:none; }
+    .search button { border:0; background:white; padding:0 15px; cursor:pointer; font-size:18px; }
+    .links { margin-left:auto; display:flex; gap:22px; align-items:center; font-size:14px; }
+    .links a { color:var(--ink); text-decoration:none; }
+    nav { border-top:1px solid #f3f3f3; }
+    nav .navinner { max-width:1180px; margin:auto; padding:12px 20px; display:flex; gap:28px; overflow:auto; white-space:nowrap; font-size:14px; }
+    nav a { text-decoration:none; color:#444; }
+    main { max-width:1180px; margin:30px auto; padding:0 20px; }
+    .hero { background:#fcecf8; border-radius:10px; padding:42px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .hero h1 { font-size:clamp(30px,4vw,46px); margin:0 0 12px; color:#3b1634; }
+    .hero p { margin:0; color:#68465f; font-size:17px; }
+    .hero .art { font-size:70px; }
+    .benefits { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; padding:20px; margin:22px 0 32px; border:1px solid var(--line); border-radius:8px; color:#444; font-size:14px; }
+    h2 { font-size:25px; margin:0 0 20px; }
+    .categories { display:grid; grid-template-columns:repeat(6,1fr); gap:14px; margin-bottom:38px; }
+    .category { background:#fff7fc; border:1px solid #f5e4f0; border-radius:8px; padding:20px 8px; text-align:center; font-weight:600; }
+    .category span { display:block; font-size:30px; margin-bottom:9px; }
+    .products { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+    .product { border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+    .placeholder { height:190px; display:grid; place-items:center; background:#f4f4f4; font-size:58px; }
+    .details { padding:13px; }
+    .details h3 { font-size:15px; font-weight:500; margin:0 0 9px; }
+    .price { font-size:20px; font-weight:700; }
+    .delivery { color:#16834b; font-size:12px; margin-top:7px; }
+    footer { margin-top:50px; padding:28px 20px; background:#f8f8f8; text-align:center; color:var(--muted); font-size:13px; }
+    @media(max-width:760px) {
+      .top { flex-wrap:wrap; gap:12px; } .search { order:3; max-width:none; flex-basis:100%; }
+      .links { gap:13px; } .hero { padding:28px 22px; } .hero .art { font-size:48px; }
+      .categories { grid-template-columns:repeat(3,1fr); } .products { grid-template-columns:repeat(2,1fr); gap:10px; }
+      .placeholder { height:145px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <a class="logo" href="#">meesho</a>
+      <form class="search" onsubmit="event.preventDefault(); alert('Search will be connected in the next step.');">
+        <input type="search" placeholder="Try Saree, Kurti or anything you like" aria-label="Search products" />
+        <button aria-label="Search">⌕</button>
+      </form>
+      <div class="links"><a href="#">Become a Supplier</a><a href="#">Profile</a><a href="#">Cart 🛒</a></div>
+    </div>
+    <nav><div class="navinner">
+      <a href="#">Women Ethnic</a><a href="#">Women Western</a><a href="#">Men</a><a href="#">Kids</a><a href="#">Home & Kitchen</a><a href="#">Beauty & Health</a><a href="#">Electronics</a>
+    </div></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div><h1>Find your style.<br />Love the price.</h1><p>Everyday essentials and trending finds, all in one place.</p></div>
+      <div class="art" aria-hidden="true">🛍️</div>
+    </section>
+    <section class="benefits"><span>🚚 Free delivery on eligible orders</span><span>🔒 Secure shopping</span><span>↩️ Easy returns</span></section>
+    <section><h2>Shop by category</h2>
+      <div class="categories">
+        <div class="category"><span>👗</span>Ethnic wear</div><div class="category"><span>👚</span>Western wear</div><div class="category"><span>👔</span>Men</div><div class="category"><span>🧸</span>Kids</div><div class="category"><span>🏠</span>Home</div><div class="category"><span>💄</span>Beauty</div>
+      </div>
+    </section>
+    <section><h2>Popular picks</h2>
+      <div class="products">
+        <article class="product"><div class="placeholder">👗</div><div class="details"><h3>Printed everyday kurti</h3><div class="price">₹399</div><div class="delivery">Free delivery</div></div></article>
+        <article class="product"><div class="placeholder">🎒</div><div class="details"><h3>Casual everyday backpack</h3><div class="price">₹499</div><div class="delivery">Free delivery</div></div></article>
+        <article class="product"><div class="placeholder">⌚</div><div class="details"><h3>Classic style wrist watch</h3><div class="price">₹299</div><div class="delivery">Free delivery</div></div></article>
+        <article class="product"><div class="placeholder">🛏️</div><div class="details"><h3>Printed bedsheet set</h3><div class="price">₹549</div><div class="delivery">Free delivery</div></div></article>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Meesho — Shopping made simple. Demo storefront; products and checkout are sample content.</footer>
+</body>
+</html>
