@@ -1,0 +1,1 @@
+document.querySelectorAll("form[data-demo-form]").forEach(form=>form.addEventListener("submit",e=>{e.preventDefault();const msg=form.querySelector(".message");if(msg){msg.textContent="Frontend preview only — Supabase is not connected yet. Your details have not been submitted or stored.";msg.classList.add("show");}}));
